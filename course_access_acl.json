@@ -1,0 +1,17 @@
+[
+  {
+    "keyPrefix": "s3://career4all-catalog-shuvodip/Medicine/",
+    "aclEntries": [
+      {
+        "Name": "qbusiness@vocareum.com",
+        "Type": "USER",
+        "Access": "ALLOW"
+      },
+      {
+        "Name": "qbusiness_2@vocareum.com",
+        "Type": "USER",
+        "Access": "DENY"
+      }
+    ]
+  }
+]
